@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T19:59:28+08:00",
+  "expected_blender_version": "3.6.22",
+  "overall": "PASS",
+  "summary": {
+    "total": 26,
+    "counts": {
+      "PASS": 22,
+      "FAIL": 0,
+      "WARN": 0,
+      "SKIP": 0,
+      "INFO": 4
+    },
+    "required_failures": [],
+    "warnings": [],
+    "passed": true,
+    "elapsed_seconds": 5.33
+  },
+  "environment": {
+    "blender_version": "3.6.22",
+    "blender_version_tuple": [
+      3,
+      6,
+      22
+    ],
+    "background": true,
+    "python_version": "3.10.13",
+    "python_executable": "/Applications/Blender.app/Contents/Resources/3.6/python/bin/python3.10",
+    "platform": "macOS-12.7.4-x86_64-i386-64bit",
+    "machine": "x86_64",
+    "macos_version": "12.7.4",
+    "cpu_count": 8,
+    "ram_gb": 16.0,
+    "modules": {
+      "bmesh": true,
+      "mathutils": true,
+      "bpy_extras": true,
+      "numpy": true,
+      "addon_utils": true
+    },
+    "build_options": {
+      "cycles": true,
+      "codec_ffmpeg": true,
+      "openmp": true,
+      "opencolorio": true,
+      "opensubdiv": true,
+      "usd": true,
+      "alembic": true,
+      "haru": true,
+      "image_openexr": true
+    },
+    "bpy_surface": {
+      "bpy.app.version": true,
+      "bpy.data": true,
+      "bpy.ops": true,
+      "bpy.types": true,
+      "bpy.context": true
+    },
+    "render_engines_enumerated": [
+      "BLENDER_EEVEE"
+    ],
+    "eevee_settings": {
+      "taa_render_samples": true,
+      "use_gtao": true,
+      "use_soft_shadows": true,
+      "shadow_cube_size": true
+    },
+    "project_root": "/Users/necklace/work/projects/Mini-games/warring-states-game",
+    "project_paths": {
+      "CLAUDE.md": true,
+      "DIRECTORY_STRUCTURE.md": true,
+      "02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md": true,
+      "07_Development": true,
+      "03_Characters": true,
+      "09_Testing": true
+    },
+    "disk_free_gb": 191.2
+  },
+  "checks": [
+    {
+      "id": "runtime.blender_version",
+      "name": "Blender 版本",
+      "category": "runtime",
+      "required": true,
+      "status": "PASS",
+      "detail": "Blender 3.6.22，与期望版本精确匹配",
+      "duration_seconds": 0.0,
+      "evidence": {}
+    },
+    {
+      "id": "runtime.background",
+      "name": "后台模式",
+      "category": "runtime",
+      "required": true,
+      "status": "PASS",
+      "detail": "处于后台模式（bpy.app.background=True）",
+      "duration_seconds": 0.0,
+      "evidence": {}
+    },
+    {
+      "id": "runtime.python",
+      "name": "Python 版本",
+      "category": "runtime",
+      "required": true,
+      "status": "PASS",
+      "detail": "Python 3.10.13",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "executable": "/Applications/Blender.app/Contents/Resources/3.6/python/bin/python3.10"
+      }
+    },
+    {
+      "id": "runtime.platform",
+      "name": "平台信息",
+      "category": "runtime",
+      "required": false,
+      "status": "INFO",
+      "detail": "x86_64 / macOS 12.7.4 / CPU 8 核 / RAM 16.0 GB",
+      "duration_seconds": 0.016,
+      "evidence": {}
+    },
+    {
+      "id": "runtime.modules",
+      "name": "Python 核心模块",
+      "category": "runtime",
+      "required": true,
+      "status": "PASS",
+      "detail": "核心模块可用；numpy 1.23.5",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "modules": {
+          "bmesh": true,
+          "mathutils": true,
+          "bpy_extras": true,
+          "numpy": true,
+          "addon_utils": true
+        }
+      }
+    },
+    {
+      "id": "runtime.build_options",
+      "name": "Blender 构建选项",
+      "category": "runtime",
+      "required": false,
+      "status": "INFO",
+      "detail": "构建选项：{'cycles': True, 'codec_ffmpeg': True, 'openmp': True, 'opencolorio': True, 'opensubdiv': True, 'usd': True, 'alembic': True, 'haru': True, 'image_openexr': True}",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "build_options": {
+          "cycles": true,
+          "codec_ffmpeg": true,
+          "openmp": true,
+          "opencolorio": true,
+          "opensubdiv": true,
+          "usd": true,
+          "alembic": true,
+          "haru": true,
+          "image_openexr": true
+        }
+      }
+    },
+    {
+      "id": "api.bpy_surface",
+      "name": "bpy 核心 API",
+      "category": "api",
+      "required": true,
+      "status": "PASS",
+      "detail": "bpy 核心 API 可用",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "bpy.app.version": true,
+        "bpy.data": true,
+        "bpy.ops": true,
+        "bpy.types": true,
+        "bpy.context": true
+      }
+    },
+    {
+      "id": "api.bone_collections",
+      "name": "骨骼集合 API",
+      "category": "api",
+      "required": false,
+      "status": "PASS",
+      "detail": "使用 3.6 骨骼层（Bone Layers）API；4.x 的 Bone Collections 在 3.6.22 不存在",
+      "duration_seconds": 0.076,
+      "evidence": {
+        "bone_collections": false,
+        "bone_layers": true
+      }
+    },
+    {
+      "id": "api.action_keyframes",
+      "name": "Action 关键帧 API",
+      "category": "api",
+      "required": true,
+      "status": "PASS",
+      "detail": "Action 关键帧曲线 3 条，范围 [1.0, 20.0]，fake_user=True，NLA=True",
+      "duration_seconds": 0.052,
+      "evidence": {
+        "fcurves": 3,
+        "frame_range": [
+          1.0,
+          20.0
+        ],
+        "fake_user": true,
+        "nla": true
+      }
+    },
+    {
+      "id": "api.auto_weights",
+      "name": "自动权重绑定",
+      "category": "api",
+      "required": true,
+      "status": "PASS",
+      "detail": "自动权重生成 2 个顶点组、修改器 ['ARMATURE']；未加权顶点 0",
+      "duration_seconds": 0.052,
+      "evidence": {
+        "groups": [
+          "root",
+          "child"
+        ],
+        "modifiers": [
+          "ARMATURE"
+        ],
+        "unweighted_vertices": 0
+      }
+    },
+    {
+      "id": "gltf.addon",
+      "name": "glTF 插件",
+      "category": "gltf",
+      "required": true,
+      "status": "PASS",
+      "detail": "glTF 插件已启用，版本 (3, 6, 28)",
+      "duration_seconds": 0.001,
+      "evidence": {
+        "version": [
+          3,
+          6,
+          28
+        ]
+      }
+    },
+    {
+      "id": "gltf.operators",
+      "name": "glTF operator",
+      "category": "gltf",
+      "required": true,
+      "status": "PASS",
+      "detail": "glTF 导入与导出 operator 均存在",
+      "duration_seconds": 0.0,
+      "evidence": {}
+    },
+    {
+      "id": "gltf.export_props",
+      "name": "GLB 导出参数兼容性",
+      "category": "gltf",
+      "required": true,
+      "status": "PASS",
+      "detail": "18 项必需导出参数全部存在",
+      "duration_seconds": 0.0,
+      "evidence": {}
+    },
+    {
+      "id": "gltf.roundtrip",
+      "name": "GLB 导出与回导",
+      "category": "gltf",
+      "required": true,
+      "status": "PASS",
+      "detail": "GLB 5340 字节；animations=['Idle']，skins=1，materials=1，节点 ['EnvCheckBody']，顶点属性=完整；回导 objects=[('EnvCheckRig', 'ARMATURE'), ('EnvCheckBody', 'MESH')]，actions=['Idle_EnvCheckRig']",
+      "duration_seconds": 0.175,
+      "evidence": {
+        "glb": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/roundtrip_skinned.glb",
+        "bytes": 5340,
+        "sha256": "caad794efcd59e0f1630a37af94088340985fd9f0ea0e750c699498996981926",
+        "asset_version": "2.0",
+        "generator": "Khronos glTF Blender I/O v3.6.28",
+        "animations": [
+          "Idle"
+        ],
+        "skins": 1,
+        "materials": [
+          "EnvCheckBodyMat"
+        ],
+        "mesh_count": 1,
+        "skinned_nodes": [
+          "EnvCheckBody"
+        ],
+        "vertex_attributes": [
+          [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ]
+        ],
+        "import_objects": [
+          [
+            "EnvCheckRig",
+            "ARMATURE"
+          ],
+          [
+            "EnvCheckBody",
+            "MESH"
+          ]
+        ],
+        "import_actions": [
+          "Idle_EnvCheckRig"
+        ],
+        "import_materials": [
+          "EnvCheckBodyMat"
+        ],
+        "import_bones": [
+          "root",
+          "child"
+        ],
+        "import_uvs": [
+          "UVMap"
+        ],
+        "import_vertex_groups": [
+          "root",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "gltf.draco",
+      "name": "Draco 可用性（可选）",
+      "category": "gltf",
+      "required": false,
+      "status": "PASS",
+      "detail": "Draco 压缩可用（仅验证可用性，未决定正式采用）",
+      "duration_seconds": 0.071,
+      "evidence": {
+        "glb": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/roundtrip_draco.glb",
+        "extensions": [
+          "KHR_draco_mesh_compression"
+        ],
+        "bytes": 4148
+      }
+    },
+    {
+      "id": "render.engines",
+      "name": "渲染引擎枚举",
+      "category": "render",
+      "required": false,
+      "status": "INFO",
+      "detail": "枚举到的渲染引擎：['BLENDER_EEVEE']（实际可用性以渲染测试为准）",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "engines": [
+          "BLENDER_EEVEE"
+        ]
+      }
+    },
+    {
+      "id": "render.eevee",
+      "name": "Eevee 后台渲染",
+      "category": "render",
+      "required": true,
+      "status": "PASS",
+      "detail": "Eevee 渲染 eevee_front.png：128x128，alpha[0.00,1.00]，rgb_std=0.258，耗时 3.46s；参数 {'taa_render_samples': True, 'use_gtao': True, 'use_soft_shadows': True, 'shadow_cube_size': True}",
+      "duration_seconds": 3.522,
+      "evidence": {
+        "stats": {
+          "alpha_min": 0.0,
+          "alpha_max": 1.0,
+          "alpha_mean": 0.34439408779144287,
+          "rgb_min": 0.0,
+          "rgb_max": 0.803921639919281,
+          "rgb_mean": 0.17023734748363495,
+          "rgb_std": 0.25816765427589417,
+          "width": 128,
+          "height": 128,
+          "bytes": 15633,
+          "sha256": "c2a2f67f889d79c9ead9e36e13e88e345ca0da325abc3d7325e7fd12a2f2aa2a"
+        },
+        "file": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/eevee_front.png",
+        "settings": {
+          "taa_render_samples": true,
+          "use_gtao": true,
+          "use_soft_shadows": true,
+          "shadow_cube_size": true
+        }
+      }
+    },
+    {
+      "id": "render.multiview",
+      "name": "多视角预览渲染",
+      "category": "render",
+      "required": true,
+      "status": "PASS",
+      "detail": "4 个视角渲染完成，不同图像 4/4；front 0.108s/15633B，side 0.107s/15406B，back 0.103s/14827B，iso45 0.105s/15787B",
+      "duration_seconds": 0.493,
+      "evidence": {
+        "views": {
+          "front": {
+            "alpha_min": 0.0,
+            "alpha_max": 1.0,
+            "alpha_mean": 0.34439408779144287,
+            "rgb_min": 0.0,
+            "rgb_max": 0.803921639919281,
+            "rgb_mean": 0.17023734748363495,
+            "rgb_std": 0.25816765427589417,
+            "width": 128,
+            "height": 128,
+            "bytes": 15633,
+            "sha256": "8a70a19ed1939b0b14f35fcc2225763bcb75d2dd5fa9d97facca309857591da5",
+            "duration_seconds": 0.108,
+            "azimuth_deg": 0
+          },
+          "side": {
+            "alpha_min": 0.0,
+            "alpha_max": 1.0,
+            "alpha_mean": 0.34439408779144287,
+            "rgb_min": 0.0,
+            "rgb_max": 0.8000000715255737,
+            "rgb_mean": 0.16466328501701355,
+            "rgb_std": 0.25370997190475464,
+            "width": 128,
+            "height": 128,
+            "bytes": 15406,
+            "sha256": "525cca29abe08c65e4ab12df929b29fc250dc0084b7e90af32951974b86c162e",
+            "duration_seconds": 0.107,
+            "azimuth_deg": 90
+          },
+          "back": {
+            "alpha_min": 0.0,
+            "alpha_max": 1.0,
+            "alpha_mean": 0.34439408779144287,
+            "rgb_min": 0.0,
+            "rgb_max": 0.8196079134941101,
+            "rgb_mean": 0.09204325824975967,
+            "rgb_std": 0.1763210892677307,
+            "width": 128,
+            "height": 128,
+            "bytes": 14827,
+            "sha256": "f8dee3a56b64bd3df2b51ce36944153f9fb415fde1abee0a1873c949c31f88ea",
+            "duration_seconds": 0.103,
+            "azimuth_deg": 180
+          },
+          "iso45": {
+            "alpha_min": 0.0,
+            "alpha_max": 1.0,
+            "alpha_mean": 0.34439408779144287,
+            "rgb_min": 0.0,
+            "rgb_max": 0.803921639919281,
+            "rgb_mean": 0.18599040806293488,
+            "rgb_std": 0.2702064514160156,
+            "width": 128,
+            "height": 128,
+            "bytes": 15787,
+            "sha256": "44ab100d45ad44e509618d5a950b62762b8734638c92da3fa96eed5e6761cf93",
+            "duration_seconds": 0.105,
+            "azimuth_deg": 45
+          }
+        },
+        "distinct": 4
+      }
+    },
+    {
+      "id": "render.workbench",
+      "name": "Workbench 渲染（降级方案）",
+      "category": "render",
+      "required": false,
+      "status": "PASS",
+      "detail": "Workbench 渲染 64x64，4234B，耗时 0.60s",
+      "duration_seconds": 0.658,
+      "evidence": {
+        "stats": {
+          "alpha_min": 1.0,
+          "alpha_max": 1.0,
+          "alpha_mean": 1.0,
+          "rgb_min": 0.19607844948768616,
+          "rgb_max": 0.7058823704719543,
+          "rgb_mean": 0.3625689744949341,
+          "rgb_std": 0.13910748064517975,
+          "width": 64,
+          "height": 64,
+          "bytes": 4234,
+          "sha256": "b4aa48ba3b06effb84cc4ec14e2d22ca725633ddc751a8b14cd41a890bb1afec"
+        },
+        "file": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/workbench_smoke.png"
+      }
+    },
+    {
+      "id": "render.cycles",
+      "name": "Cycles CPU 渲染（备选）",
+      "category": "render",
+      "required": false,
+      "status": "PASS",
+      "detail": "Cycles CPU 渲染 64x64，5395B，耗时 0.04s",
+      "duration_seconds": 0.105,
+      "evidence": {
+        "stats": {
+          "alpha_min": 1.0,
+          "alpha_max": 1.0,
+          "alpha_mean": 1.0,
+          "rgb_min": 0.07450980693101883,
+          "rgb_max": 0.8000000715255737,
+          "rgb_mean": 0.306753933429718,
+          "rgb_std": 0.19335097074508667,
+          "width": 64,
+          "height": 64,
+          "bytes": 5395,
+          "sha256": "a979956aad479dc7e2f601b73c5b490d7190356a753493c7dc9c715dcdf30666"
+        },
+        "file": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/cycles_smoke.png"
+      }
+    },
+    {
+      "id": "render.gpu_info",
+      "name": "GPU 信息",
+      "category": "render",
+      "required": false,
+      "status": "INFO",
+      "detail": "GPU 信息：{'backend': 'OPENGL', 'vendor': 'Intel Inc.', 'renderer': 'Intel Iris Pro OpenGL Engine', 'version': '4.1 INTEL-18.8.16'}",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "backend": "OPENGL",
+        "vendor": "Intel Inc.",
+        "renderer": "Intel Iris Pro OpenGL Engine",
+        "version": "4.1 INTEL-18.8.16"
+      }
+    },
+    {
+      "id": "io.blend_roundtrip",
+      "name": ".blend 存取",
+      "category": "io",
+      "required": true,
+      "status": "PASS",
+      "detail": ".blend 保存/打开成功，397268 字节；objects=['EnvCheckBlendCube']，materials=['EnvCheckBlendMat']",
+      "duration_seconds": 0.107,
+      "evidence": {
+        "file": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923/roundtrip_scene.blend",
+        "bytes": 397268,
+        "objects": [
+          "EnvCheckBlendCube"
+        ],
+        "materials": [
+          "EnvCheckBlendMat"
+        ]
+      }
+    },
+    {
+      "id": "project.paths",
+      "name": "项目路径",
+      "category": "io",
+      "required": true,
+      "status": "PASS",
+      "detail": "项目根目录与关键路径有效：/Users/necklace/work/projects/Mini-games/warring-states-game",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "CLAUDE.md": true,
+        "DIRECTORY_STRUCTURE.md": true,
+        "02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md": true,
+        "07_Development": true,
+        "03_Characters": true,
+        "09_Testing": true
+      }
+    },
+    {
+      "id": "io.disk_space",
+      "name": "磁盘空间",
+      "category": "io",
+      "required": false,
+      "status": "PASS",
+      "detail": "项目所在磁盘剩余 191.2 GB",
+      "duration_seconds": 0.0,
+      "evidence": {
+        "free_gb": 191.2,
+        "total_gb": 372.6
+      }
+    },
+    {
+      "id": "io.write_permission",
+      "name": "输出目录写权限",
+      "category": "io",
+      "required": true,
+      "status": "PASS",
+      "detail": "报告目录可写：/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923",
+      "duration_seconds": 0.001,
+      "evidence": {
+        "dir": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923"
+      }
+    },
+    {
+      "id": "report.write",
+      "name": "报告写入",
+      "category": "io",
+      "required": true,
+      "status": "PASS",
+      "detail": "计划写入 /Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/BLENDER_ENV_CHECK_20261205_195923.json / /Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/BLENDER_ENV_CHECK_20261205_195923.md",
+      "duration_seconds": null,
+      "evidence": {
+        "evidence_dir": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923"
+      }
+    }
+  ],
+  "report_files": {
+    "project_root": "/Users/necklace/work/projects/Mini-games/warring-states-game",
+    "out_dir": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv",
+    "evidence_dir": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/evidence_20261205_195923",
+    "json": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/BLENDER_ENV_CHECK_20261205_195923.json",
+    "markdown": "/Users/necklace/work/projects/Mini-games/warring-states-game/09_Testing/Reports/BlenderEnv/BLENDER_ENV_CHECK_20261205_195923.md"
+  },
+  "command": "/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --disable-autoexec --python-exit-code 1 --python 07_Development/tools/blender/blender_env_check.py -- --expected-version 3.6.22",
+  "notes": [
+    "本报告只验证 Blender 3.6.22 自动化所需的技术能力，不代表角色建模、动画质量或 Cocos Creator 集成已经通过。",
+    "gpu.platform 在部分后台环境可能不可用；Eevee 实际渲染测试是图形能力的有效证据。",
+    "本机为 Intel Iris Pro + macOS 12.7.4，Metal 能力有限并会输出兼容性警告；不得据此推断 Apple Silicon 或新版 GPU 的表现。",
+    "GLB 导出基线参数已在本次检测中实际使用；正式资产导出参数仍需在角色管线中逐项验收。"
+  ]
+}

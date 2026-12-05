@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.24",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "2e0fed83-aed8-47bb-91dd-613a508c1b35",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/Scripts/Camera/IsometricCameraRig.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

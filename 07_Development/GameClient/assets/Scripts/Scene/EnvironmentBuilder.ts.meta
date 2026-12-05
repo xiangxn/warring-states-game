@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.24",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "ca107e6c-4c31-4c7c-a5c9-80ba22b48f8c",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/Scripts/Scene/EnvironmentBuilder.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

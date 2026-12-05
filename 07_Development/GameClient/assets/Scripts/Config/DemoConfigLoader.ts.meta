@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.24",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "65878e84-156c-4db2-b6b7-2d5eee89f954",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/Scripts/Config/DemoConfigLoader.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

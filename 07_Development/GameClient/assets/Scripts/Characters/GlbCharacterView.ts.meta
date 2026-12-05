@@ -1,0 +1,13 @@
+{
+  "ver": "4.0.24",
+  "importer": "typescript",
+  "imported": true,
+  "uuid": "b57c0e87-6a98-4069-812a-00057d1a7eb1",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "moduleId": "project:///assets/Scripts/Characters/GlbCharacterView.js",
+    "importerSettings": 7,
+    "simulateGlobals": []
+  }
+}

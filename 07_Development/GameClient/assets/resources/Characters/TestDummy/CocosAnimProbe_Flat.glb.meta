@@ -1,0 +1,153 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "2f6d1": {
+      "importer": "gltf-mesh",
+      "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2f6d1",
+      "displayName": "",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "9b55f": {
+      "importer": "gltf-skeleton",
+      "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@9b55f",
+      "displayName": "",
+      "id": "9b55f",
+      "name": "ProbeRig.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 1
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2056f": {
+      "importer": "gltf-material",
+      "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2056f",
+      "displayName": "",
+      "id": "2056f",
+      "name": "ProbeMat.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2ca8e": {
+      "importer": "gltf-scene",
+      "uuid": "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2ca8e",
+      "displayName": "",
+      "id": "2ca8e",
+      "name": "CocosAnimProbe_Flat.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Idle",
+        "duration": 2,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 2,
+            "wrapMode": 2,
+            "previousId": "c2696"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2f6d1"
+      ],
+      "skeletons": [
+        "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@9b55f"
+      ],
+      "textures": [],
+      "materials": [
+        "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2056f"
+      ],
+      "scenes": [
+        "0f4a36dc-a07f-428f-a5bd-7cf03f4b1b70@2ca8e"
+      ]
+    }
+  }
+}

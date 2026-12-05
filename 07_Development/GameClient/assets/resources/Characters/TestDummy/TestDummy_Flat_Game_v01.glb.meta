@@ -1,0 +1,576 @@
+{
+  "ver": "2.3.13",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6",
+  "files": [
+    "__original-animation-0.cconb",
+    "__original-animation-1.cconb",
+    "__original-animation-2.cconb",
+    "__original-animation-3.cconb",
+    "__original-animation-4.cconb",
+    "__original-animation-5.cconb"
+  ],
+  "subMetas": {
+    "53285": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@53285",
+      "displayName": "",
+      "id": "53285",
+      "name": "MAT_TestDummy_Wood.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "57146": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@57146",
+      "displayName": "",
+      "id": "57146",
+      "name": "Walk.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "59185": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@59185",
+      "displayName": "",
+      "id": "59185",
+      "name": "MAT_TestDummy_ClothDark.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "76879": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@76879",
+      "displayName": "",
+      "id": "76879",
+      "name": "TestDummy_Spear_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 178
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bad91": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@bad91",
+      "displayName": "",
+      "id": "bad91",
+      "name": "TestDummy_Body_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 5588
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7d1cb": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@7d1cb",
+      "displayName": "",
+      "id": "7d1cb",
+      "name": "TestDummy_Foot_L_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 376
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7db1a": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@7db1a",
+      "displayName": "",
+      "id": "7db1a",
+      "name": "TestDummy_Foot_R_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 376
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3081a": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@3081a",
+      "displayName": "",
+      "id": "3081a",
+      "name": "TestDummy_Hand_L_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e16bd": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@e16bd",
+      "displayName": "",
+      "id": "e16bd",
+      "name": "TestDummy_Hand_R_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 456
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "18ab1": {
+      "importer": "gltf-mesh",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@18ab1",
+      "displayName": "",
+      "id": "18ab1",
+      "name": "TestDummy_Head_Mesh.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 3468
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2cd1c": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@2cd1c",
+      "displayName": "",
+      "id": "2cd1c",
+      "name": "Attack.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "ca7e4": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@ca7e4",
+      "displayName": "",
+      "id": "ca7e4",
+      "name": "Death.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1.5
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "6c2ab": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@6c2ab",
+      "displayName": "",
+      "id": "6c2ab",
+      "name": "Hit.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "c2696": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@c2696",
+      "displayName": "",
+      "id": "c2696",
+      "name": "Idle.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "9292d": {
+      "importer": "gltf-animation",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@9292d",
+      "displayName": "",
+      "id": "9292d",
+      "name": "Run.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.800000011920929
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "a633f": {
+      "importer": "gltf-skeleton",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@a633f",
+      "displayName": "",
+      "id": "a633f",
+      "name": "TestDummy_Rig.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 23
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "113ea": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@113ea",
+      "displayName": "",
+      "id": "113ea",
+      "name": "MAT_TestDummy_Cloth.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2dda": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@b2dda",
+      "displayName": "",
+      "id": "b2dda",
+      "name": "MAT_TestDummy_Leather.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9bb29": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@9bb29",
+      "displayName": "",
+      "id": "9bb29",
+      "name": "MAT_TestDummy_Skin.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbca0": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@dbca0",
+      "displayName": "",
+      "id": "dbca0",
+      "name": "MAT_TestDummy_Metal.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "805d4": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@805d4",
+      "displayName": "",
+      "id": "805d4",
+      "name": "MAT_TestDummy_EyeWhite.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "03dd3": {
+      "importer": "gltf-material",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@03dd3",
+      "displayName": "",
+      "id": "03dd3",
+      "name": "MAT_TestDummy_EyeDark.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d98aa": {
+      "importer": "gltf-scene",
+      "uuid": "a26aab2a-6906-4e46-940d-761841cceeb6@d98aa",
+      "displayName": "",
+      "id": "d98aa",
+      "name": "TestDummy_Flat_Game_v01.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Attack",
+        "duration": 1,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Attack",
+            "from": 0,
+            "to": 1,
+            "wrapMode": 2,
+            "previousId": "2cd1c"
+          }
+        ]
+      },
+      {
+        "name": "Death",
+        "duration": 1.5,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Death",
+            "from": 0,
+            "to": 1.5,
+            "wrapMode": 2,
+            "previousId": "ca7e4"
+          }
+        ]
+      },
+      {
+        "name": "Hit",
+        "duration": 0.5,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Hit",
+            "from": 0,
+            "to": 0.5,
+            "wrapMode": 2,
+            "previousId": "6c2ab"
+          }
+        ]
+      },
+      {
+        "name": "Idle",
+        "duration": 2,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Idle",
+            "from": 0,
+            "to": 2,
+            "wrapMode": 2,
+            "previousId": "c2696"
+          }
+        ]
+      },
+      {
+        "name": "Run",
+        "duration": 0.800000011920929,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Run",
+            "from": 0,
+            "to": 0.800000011920929,
+            "wrapMode": 2,
+            "previousId": "9292d"
+          }
+        ]
+      },
+      {
+        "name": "Walk",
+        "duration": 1,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Walk",
+            "from": 0,
+            "to": 1,
+            "wrapMode": 2,
+            "previousId": "57146"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "a26aab2a-6906-4e46-940d-761841cceeb6@bad91",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@7d1cb",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@7db1a",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@3081a",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@e16bd",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@18ab1",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@76879"
+      ],
+      "skeletons": [
+        "a26aab2a-6906-4e46-940d-761841cceeb6@a633f"
+      ],
+      "textures": [],
+      "materials": [
+        "a26aab2a-6906-4e46-940d-761841cceeb6@113ea",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@59185",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@b2dda",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@9bb29",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@dbca0",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@805d4",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@03dd3",
+        "a26aab2a-6906-4e46-940d-761841cceeb6@53285"
+      ],
+      "scenes": [
+        "a26aab2a-6906-4e46-940d-761841cceeb6@d98aa"
+      ]
+    }
+  }
+}
