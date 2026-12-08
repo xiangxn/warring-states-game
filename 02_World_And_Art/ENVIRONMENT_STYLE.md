@@ -1,7 +1,9 @@
 # ENVIRONMENT STYLE — 环境与场景风格规范
 
-> 文档状态：**DRAFT**
-> 最后更新：2026-12-05
+> 文档状态：**CONFIRMED（V1 基础）**
+> 最后更新：2026-12-08
+> 设计阶段：D6 美术需求（V1 基础定稿）
+> 美术需求：[ART_REQUIREMENTS.md](ART_REQUIREMENTS.md)
 > 上位基准：[PROJECT_WORLD_AND_ART_BIBLE.md](PROJECT_WORLD_AND_ART_BIBLE.md)（V1.0）
 > 基准章节：§5、§8
 > 本文性质：基准文档的细分展开，不替代原文
@@ -34,7 +36,7 @@
 - 城墙、城门和瞭望设施。
 - 城内营地与军营。
 - 山口、河谷和道路。
-- 粮仓、木栅营寨。
+- 军营、攻城营地与木栅营寨。
 - 田地、树林、岩石和水域。
 - 关卡中的防御设施与进攻路线。
 
@@ -58,24 +60,24 @@
 
 ## 3. 环境构成
 
-项目已预留以下资源分类：
+项目当前处于设计阶段，尚未建立场景资源目录。以下为未来需要设计的场景资源分类：
 
-| 类别 | 目录 | 当前状态 |
-| --- | --- | --- |
-| 地图模板 | `04_Environments/Maps/Map_Templates/` | 待设计 |
-| 地形 | `04_Environments/Maps/Terrain/` | 待设计 |
-| 装饰 | `04_Environments/Maps/Decorations/` | 待设计 |
-| 中山国城池 | `04_Environments/Castles/Zhongshan/` | 待设计 |
-| 城墙 | `04_Environments/Castles/City_Walls/` | 待设计 |
-| 城门 | `04_Environments/Castles/Gates/` | 待设计 |
-| 塔楼 | `04_Environments/Castles/Towers/` | 待设计 |
-| 防御建筑 | `04_Environments/Castles/Defensive_Buildings/` | 待设计 |
-| 战场地面 | `04_Environments/Battlefield/Ground/` | 待设计 |
-| 战场障碍 | `04_Environments/Battlefield/Obstacles/` | 待设计 |
-| 战场道具 | `04_Environments/Battlefield/Props/` | 待设计 |
-| 场景导出 | `04_Environments/Export/` | 无正式资源 |
+| 类别 | 当前状态 |
+| --- | --- |
+| 地图模板 | 待设计 |
+| 地形 | 待设计 |
+| 装饰 | 待设计 |
+| 中山国城池 | 待设计 |
+| 城墙 | 待设计 |
+| 城门 | 待设计 |
+| 塔楼 | 待设计 |
+| 防御建筑 | 待设计 |
+| 战场地面 | 待设计 |
+| 战场障碍 | 待设计 |
+| 战场道具 | 待设计 |
+| 场景导出 | 无正式资源 |
 
-目录层级是资源规划，不代表各对象的玩法功能、尺寸或数量已确定。
+资源分类是设计规划，不代表各对象的玩法功能、尺寸或数量已确定；实施目录在设计定稿后重新建立。
 
 ## 4. 环境视觉草案
 
@@ -92,9 +94,9 @@
 
 - 城墙、城门、塔楼和防御建筑应有清楚的轮廓和职能差异。
 - 建筑结构要服务攻城玩法信息表达，不为了历史细节堆砌而遮挡攻击点或战斗区域。
-- 攻击点的视觉表现必须谨慎设计，保证在移动端和城防背景中可辨识；具体标记系统尚未确认。
-- 中山国城池应有自己的视觉特征，但不得在完成国家设定与正式设计前自行确定造型。
-- 城池模块需要支持不同布防组合；模块支持范围取决于城堡系统设计。
+- 攻击点的视觉表现必须谨慎设计，保证在移动端和城防背景中可辨识；选中目标、目标环与路线以 UI-01 参考图和 [UI_GUIDELINES.md](../05_UI_UX/UI_GUIDELINES.md) 为准。
+- 中山国及其他国家的城池应有视觉特征，但不得在正式设计前自行确定最终造型。
+- 城池模块需要支持 1～8 个点位的不同布局；模块支持范围取决于关卡与城池设计。
 - 城门、缺口和防御点必须在 45° 视角中容易识别。
 - 地形高低差应适度，不可造成视觉混乱或遮挡关键单位。
 
@@ -106,17 +108,18 @@
 - 场景装饰不能干扰玩家判断进攻路线和单位状态。
 - 是否存在动态环境、可破坏物或天气效果均未确认。
 
-## 5. 第一章环境主题（草案）
+## 5. 章节环境主题（V1 基线）
 
-基准文档暂定第一章为《中山国的崛起》，初期关卡围绕守边、粮草、营寨、山口和周边城邑展开。可用于环境原型探索的主题包括：
+当前 12 关 4 章 V1 基线（详见 [LEVEL_DESIGN.md](../01_Game_Design/LEVEL_DESIGN.md)）：
 
-- 边境关隘与道路。
-- 山口、河谷与狭窄通路。
-- 粮仓、木栅营寨与军营。
-- 中山国城池、城墙、城门与防御点。
-- 边城、田地、树林、岩石与水域。
+| 章节 | 环境主题 |
+| --- | --- |
+| 第一章 · 中原小国 | 平原城邑、河流桥梁、简朴城墙、木栅营地 |
+| 第二章 · 区域诸侯 | 礼制城邑、水乡、山地关隘、更完整的城墙 |
+| 第三章 · 七雄争锋 | 大型城池、木构与夯土、诸侯旗帜、复杂城防 |
+| 第四章 · 强秦对决 | 南方水域、北方边地、规整强秦城防 |
 
-这些主题只是第一章草案的场景方向，不代表具体关卡布局、城池数量或最终章节结构已经确定。详见 [WORLD_SETTING.md](WORLD_SETTING.md) 与 [LEVEL_GUIDELINES.md](../08_Levels/LEVEL_GUIDELINES.md)。
+以上为 V1 场景方向；具体关卡布局、城池模块数量与章节视觉细节在实施阶段落地。详见 [WORLD_SETTING.md](WORLD_SETTING.md) 与 [LEVEL_GUIDELINES.md](../08_Levels/LEVEL_GUIDELINES.md)。
 
 ## 6. 比例与模块化
 
@@ -182,16 +185,16 @@
 ## 11. 关联文档
 
 - [PROJECT_WORLD_AND_ART_BIBLE.md](PROJECT_WORLD_AND_ART_BIBLE.md)
+- [ART_REQUIREMENTS.md](ART_REQUIREMENTS.md)
 - [WORLD_SETTING.md](WORLD_SETTING.md)
 - [ART_DIRECTION.md](ART_DIRECTION.md)
 - [CAMERA_AND_VIEW.md](CAMERA_AND_VIEW.md)
 - [VISUAL_GUIDELINES.md](VISUAL_GUIDELINES.md)
 - [COLOR_PALETTE.md](COLOR_PALETTE.md)
-- [Environment_Index.md](../04_Environments/Environment_Index.md)
 - [CASTLE_SYSTEM.md](../01_Game_Design/CASTLE_SYSTEM.md)
 - [LEVEL_DESIGN.md](../01_Game_Design/LEVEL_DESIGN.md)
 - [LEVEL_GUIDELINES.md](../08_Levels/LEVEL_GUIDELINES.md)
 
 ## 12. 文档状态
 
-**DRAFT**：场景整体风格、场景类型、建筑历史/卡通平衡、45° 可读性要求与第一章环境主题已按基准文档建立；具体城池、地图模块、比例、材质与技术表现仍待设计验证。
+**CONFIRMED（V1 基础）**：场景整体风格、场景类型、建筑历史/卡通平衡、45° 可读性与 12 关 4 章环境主题已作为 V1 基础定稿；具体城池布局、地图模块、比例、材质与技术表现仍待实施阶段验证。

@@ -1,9 +1,5 @@
-# ---------------------------------------------------------------------------
-# warring-states-game
-# Ignore local, temporary and generated files only.
-# Project documents, source code, approved art sources and final exports must
-# remain trackable.
-# ---------------------------------------------------------------------------
+# warring-states-game — 当前为纯设计阶段
+# 忽略本地系统、编辑器与临时文件；设计文档必须纳入版本管理。
 
 # macOS
 .DS_Store
@@ -22,12 +18,8 @@ Desktop.ini
 *.swo
 *~
 
-# Logs and crash reports
+# Logs and temporary files
 *.log
-logs/
-crash-reports/
-
-# Temporary and cache files
 tmp/
 temp/
 .cache/
@@ -36,40 +28,8 @@ temp/
 *.orig
 *.autosave
 
-# Build and test output
-build/
-dist/
-coverage/
-*.tsbuildinfo
-
-# Dependency directories and package-manager caches
-node_modules/
-miniprogram_npm/
-.npm/
-.yarn/cache/
-.pnpm-store/
-
 # Local/private environment configuration
 .env
 .env.*
 !.env.example
 .claude/settings.local.json
-project.private.config.json
-local.properties
-
-# Common design-tool transient files
-*.blend1
-*.blend2
-.mayaSwatches/
-blender.crash.txt
-
-# Python tooling caches (Blender tool layer)
-__pycache__/
-*.py[cod]
-
-# Regenerable Blender tool output (reports/evidence under 09_Testing are kept)
-07_Development/tools/blender/runs/
-07_Development/tools/blender/tests/output/
-
-# Directory placeholders are intentional and should be trackable
-!.gitkeep

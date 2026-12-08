@@ -1,7 +1,9 @@
 # ANIMATION GUIDELINES — 动画规范
 
-> 文档状态：**DRAFT**
-> 最后更新：2026-12-05
+> 文档状态：**CONFIRMED（V1 基础）**
+> 最后更新：2026-12-08
+> 设计阶段：D6 美术需求（V1 基础定稿）
+> 美术需求：[ART_REQUIREMENTS.md](ART_REQUIREMENTS.md)
 > 上位基准：[PROJECT_WORLD_AND_ART_BIBLE.md](PROJECT_WORLD_AND_ART_BIBLE.md)（V1.0）
 > 基准章节：§3.4、§4.5、§4.6、§9.4
 > 本文性质：基准文档的细分展开，不替代原文
@@ -25,7 +27,7 @@
 - 受击反馈要清楚，但避免血腥。
 - 人物动作必须在 45° 等距场景和实际小屏幕尺寸下保持易读。
 - 不得用特效或宣传展示掩盖动画质量不足。
-- 基准文档建议第一个正式角色为中山国长矛兵；该角色正式立项后，必须完成可运行的 3D 模型与基础动画验证。
+- 第一个正式角色从当前首批四兵种中选定；该角色正式立项后，必须完成可运行的 3D 模型与基础动画验证。
 - 第一个角色将作为后续所有兵种的统一美术基准。
 
 ## 3. 动作分类
@@ -55,7 +57,7 @@
 
 ### 3.3 现有资源目录
 
-`03_Characters/Infantry/Spearman/animations/` 已为 `idle`、`run`、`attack`、`hit`、`death` 预留目录。目录存在只代表动作分类已预留，不代表动作设计、时长、帧数或技术方案已经确定。
+当前项目处于设计阶段，尚未建立角色动画资源目录。角色立项后再按统一命名规则建立 `animations/` 分类；目录存在只代表动作分类已预留，不代表动作设计、时长、帧数或技术方案已经确定。
 
 ## 4. 动画质量原则
 
@@ -119,7 +121,7 @@
 
 首个角色的动画需与多视图、关键细节、动作参考、45° 可读性和可运行 3D 模型一起完成验证，才能作为后续兵种的统一基准。
 
-技术栈已确认为 Cocos Creator 3.8 LTS + Blender + GLB / glTF 2.0（见 [TECH_STACK.md](../07_Development/architecture/TECH_STACK.md)）。基准文档已明确整体为卡通 3D，动画方案不得退回与 3D 角色割裂的路线；骨骼动画、关键帧、动画压缩与状态机的具体实现仍需原型验证。
+技术选型见决策 D-011；基准文档已明确整体为卡通 3D，动画方案不得退回与 3D 角色割裂的路线。骨骼动画、关键帧、动画压缩与状态机的具体实现待设计定稿后的 D7 阶段制定与验证。
 
 ## 8. 审核检查清单
 
@@ -142,7 +144,7 @@
 
 ## 9. 动画测试
 
-- 动作资源必须在 [09_Testing/Animation](../09_Testing/Animation/) 相关测试流程下验证。
+- 动作资源必须在设计定稿后建立的动画测试流程下验证；当前没有测试目录或正式动作资源。
 - 测试应覆盖循环、方向变化、战斗状态切换、设备性能和实际镜头可读性。
 - 任何后期调整都可能影响战斗节奏和视觉表现，需同步更新版本记录与测试结果。
 - 不以单个静态截帧或正面展示视频替代完整的游戏内动态验收。
@@ -178,12 +180,10 @@
 - [CHARACTER_STYLE.md](CHARACTER_STYLE.md)
 - [CAMERA_AND_VIEW.md](CAMERA_AND_VIEW.md)
 - [VISUAL_GUIDELINES.md](VISUAL_GUIDELINES.md)
-- [Character_Index.md](../03_Characters/Character_Index.md)
-- [Spearman CHARACTER_SPEC](../03_Characters/Infantry/Spearman/CHARACTER_SPEC.md)
-- [Animation Testing](../09_Testing/Animation/)
+- [GAME_DESIGN_PLAN.md](../01_Game_Design/GAME_DESIGN_PLAN.md)
+- [UNIT_SYSTEM.md](../01_Game_Design/UNIT_SYSTEM.md)
 - [BATTLE_SYSTEM.md](../01_Game_Design/BATTLE_SYSTEM.md)
-- [TECH_STACK.md](../07_Development/architecture/TECH_STACK.md)
 
 ## 13. 文档状态
 
-**DRAFT**：动画品质原则、基础动作清单、45° 要求、首个角色验证门槛与评审框架已按基准文档建立；技术栈已确认，具体技术规格、动作设计和量化门槛仍待原型及技术验证确认。
+**CONFIRMED（V1 基础）**：动画品质原则、基础动作清单、45° 要求、首个角色验证门槛与评审框架已作为 V1 基础定稿；具体技术规格、动作设计和量化门槛仍待原型及 D7 技术验证。
