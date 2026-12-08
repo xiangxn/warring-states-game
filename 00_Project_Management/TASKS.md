@@ -2,10 +2,11 @@
 
 > 文档状态：**CONFIRMED**
 > 最后更新：2026-12-08
-> 当前阶段：D1–D6 已定稿为 V1 设计基线；D7 待讨论
+> 当前阶段：D1–D6 已定稿为 V1 设计基线；D7 技术架构已定稿；实施未启动
 > 定稿方案：[GAME_DESIGN_PLAN.md](../01_Game_Design/GAME_DESIGN_PLAN.md)
 > 设计基线：[DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md)
-> 相关决策：[D-020、D-021、D-022、D-023、D-024、D-027](DECISIONS.md)
+> 技术架构：[TECHNICAL_ARCHITECTURE.md](../01_Game_Design/TECHNICAL_ARCHITECTURE.md)
+> 相关决策：[D-011、D-020、D-021、D-022、D-023、D-024、D-027、D-028、D-029、D-030、D-031](DECISIONS.md)
 
 ## 1. 文档用途
 
@@ -31,8 +32,9 @@
 | T-154 | D5 五个核心界面 | UI-01～UI-05 布局、流程、状态、组件、文案、适配 | **DONE（V1 定稿）** | [UI_GUIDELINES.md](../05_UI_UX/UI_GUIDELINES.md)、[BATTLE_UI_REFERENCE_v01.md](../05_UI_UX/Battle_UI/BATTLE_UI_REFERENCE_v01.md) |
 | T-155 | D6 美术需求 | 四兵种、八守将、小兵、城池、场景、UI、VFX、音频清单与规格 | **DONE（V1 定稿）** | [ART_REQUIREMENTS.md](../02_World_And_Art/ART_REQUIREMENTS.md) |
 | T-156 | D1–D6 V1 设计基线确认 | 用户确认 D1–D6 可作为第一版本基础，剩余基础设计由 Claude 评估定稿 | **DONE** | [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md)、[D-027](DECISIONS.md) |
-| T-157 | D7 技术实施方案与排期 | 引擎架构、数据结构、性能预算、微信适配、广告 SDK/合规、实施排期 | **TODO** | 待用户讨论后启动；见 [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) 第 9 节 |
-| T-158 | 实施阶段 | 按 D7 方案进入开发、资产制作与测试 | **BLOCKED** | 等 T-157 完成并获得用户授权 |
+| T-157 | D7 技术架构 | 引擎架构、数据结构、性能预算、微信适配、广告接口/Mock | **DONE（CONFIRMED）** | [TECHNICAL_ARCHITECTURE.md](../01_Game_Design/TECHNICAL_ARCHITECTURE.md)；D-031 定稿 |
+| T-158 | 实施阶段 | 按 D7 方案创建工程、开发、资产制作与测试 | **BLOCKED** | 等用户明确启动；D-031 明确暂不创建 Cocos 工程 |
+| T-159 | D7 实施排期与启动准备 | 排期、人力、工程创建前置清单 | **BLOCKED** | 待用户明确启动后再制定 |
 
 ## 4. V1 基线调优关注点
 
@@ -58,7 +60,8 @@
 - [CHANGELOG.md](CHANGELOG.md)
 - [DECISIONS.md](DECISIONS.md)
 - [GAME_DESIGN_PLAN.md](../01_Game_Design/GAME_DESIGN_PLAN.md)
+- [TECHNICAL_ARCHITECTURE.md](../01_Game_Design/TECHNICAL_ARCHITECTURE.md)
 
 ## 7. 文档状态
 
-**CONFIRMED**：D1–D6 已定稿为 V1 设计基线；D7 待讨论，实施阶段保持 `BLOCKED`。
+**CONFIRMED**：D1–D6 已定稿为 V1 设计基线；D7 技术架构已定稿（D-031）；实施阶段与排期保持 `BLOCKED`，暂不创建 Cocos 工程。

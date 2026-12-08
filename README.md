@@ -2,7 +2,7 @@
 
 战国题材微信小游戏项目。
 
-> 项目状态：**纯设计阶段（D-024）——D1–D6 已定稿为 V1 设计基线；D7 待讨论**
+> 项目状态：**纯设计阶段（D-024）——D1–D6 与 D7 技术架构均已定稿；实施未启动，暂不创建 Cocos 工程**
 > 文档状态：**CONFIRMED**
 > 最后更新：2026-12-08
 
@@ -30,8 +30,8 @@ UI-01 已按用户提供的 [攻城主界面参考图](05_UI_UX/Battle_UI/Battle
 - 已删除 Demo A、Blender 工具、测试报告、角色/场景资产、发布与参考素材等实施内容，不保留归档（D-023/D-024）。
 - 当前工作区没有可运行工程、角色/场景资产、构建产物或测试报告。
 - **D1–D6 已定稿为 V1 设计基线**（D-027）：玩法规则、关卡与推图、兵种与守将、金币经济与 IAA、5 个核心界面、美术需求。
-- D7 技术实施方案与排期待后续讨论。
-- 设计定稿标准：D1–D6 已作为 V1 基础定稿；D7 完成并获得用户明确授权后才进入实施。
+- **D7 技术架构已定稿**（Cocos Creator 3.8 LTS + TypeScript，D-031）；用户明确暂不创建 Cocos 工程，实施与排期未启动。
+- 设计定稿标准：D1–D6 与 D7 技术架构均已定稿；用户明确启动实施后才创建 Cocos 工程。
 - 未制作正式角色、地图、UI、特效或音频资源；没有正式数值、微信小游戏构建或真机验证。
 
 请勿把文档中的方向性描述、参考图或占位目录理解为已完成的功能或已确认的数值。
@@ -44,7 +44,8 @@ UI-01 已按用户提供的 [攻城主界面参考图](05_UI_UX/Battle_UI/Battle
 | [DIRECTORY_STRUCTURE.md](DIRECTORY_STRUCTURE.md) | 当前设计工作区目录与文档状态 |
 | [世界观与美术基准文档](02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md) | 世界观、美术、人物、场景与 UI 的最高设计依据 |
 | [定稿产品方案](01_Game_Design/GAME_DESIGN_PLAN.md) | 《战国破城》产品定位、5 界面、核心机制、IAA、兵种守将与推进路线（CONFIRMED） |
-| [V1 设计基线](00_Project_Management/DESIGN_BASELINE_V1.md) | D1–D6 定稿范围、规则决定、调优边界与 D7 待办（D-027） |
+| [V1 设计基线](00_Project_Management/DESIGN_BASELINE_V1.md) | D1–D6 定稿范围、规则决定、调优边界与 D7 技术架构（D-027） |
+| [D7 技术架构](01_Game_Design/TECHNICAL_ARCHITECTURE.md) | Cocos Creator 工程架构、战斗模拟、配置存档、微信适配、资源与性能、测试构建（CONFIRMED） |
 | [项目概览](00_Project_Management/PROJECT_OVERVIEW.md) | 定位、平台、玩法与当前设计阶段 |
 | [路线图](00_Project_Management/ROADMAP.md) | 设计定稿阶段 D1–D7 与设计后的实施路线 |
 | [任务清单](00_Project_Management/TASKS.md) | 当前设计任务与实施任务状态 |
@@ -94,7 +95,7 @@ warring-states-game/
 ## 后续需要补充的内容
 
 - D1–D6 V1 基线的后续调优意见与测试结论。
-- D7 技术实施方案、性能预算、微信适配、广告 SDK/合规与排期。
+- 实施启动后的工程创建、实施排期、性能实测与广告供应商评估；当前不创建 Cocos 工程。
 - 正式角色、场景、UI、动画、特效与音频资源制作。
 - 可玩原型的战斗平衡与试玩调优。
 
@@ -102,7 +103,7 @@ warring-states-game/
 
 ## 开始工作前
 
-请先阅读 [CLAUDE.md](CLAUDE.md)、[WORKFLOW.md](00_Project_Management/WORKFLOW.md)、[GAME_DESIGN_PLAN.md](01_Game_Design/GAME_DESIGN_PLAN.md) 与 [PROJECT_WORLD_AND_ART_BIBLE.md](02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md)。当前只推进 D7 前的设计与管理，不创建工程、不安装依赖、不制作资产、不编写业务代码；D7 技术方案完成并获得用户明确授权前，不进入实施。
+请先阅读 [CLAUDE.md](CLAUDE.md)、[WORKFLOW.md](00_Project_Management/WORKFLOW.md)、[GAME_DESIGN_PLAN.md](01_Game_Design/GAME_DESIGN_PLAN.md) 与 [PROJECT_WORLD_AND_ART_BIBLE.md](02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md)。D1–D6 与 D7 技术架构已定稿，但当前不创建工程、不安装依赖、不制作资产、不编写业务代码；用户明确启动实施前，不进入实施。
 
 ## 文档状态
 

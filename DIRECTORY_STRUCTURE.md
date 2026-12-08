@@ -53,6 +53,7 @@ warring-states-game/
 | 文件 | 说明 | 状态 |
 | --- | --- | --- |
 | [GAME_DESIGN_PLAN.md](01_Game_Design/GAME_DESIGN_PLAN.md) | 《战国破城》定稿产品方案：定位、5 界面、核心机制、IAA、兵种守将、推进路线 | CONFIRMED |
+| [TECHNICAL_ARCHITECTURE.md](01_Game_Design/TECHNICAL_ARCHITECTURE.md) | D7 技术架构：Cocos Creator、双场景、战斗模拟、配置存档、广告 Mock、资源性能、测试构建 | CONFIRMED（实施未启动） |
 | [GAME_CONCEPT.md](01_Game_Design/GAME_CONCEPT.md) | 游戏概念与题材定位 | CONFIRMED（V1 基础） |
 | [CORE_GAMEPLAY.md](01_Game_Design/CORE_GAMEPLAY.md) | 核心玩法循环与已确认边界 | CONFIRMED（V1 基础） |
 | [GAME_RULES.md](01_Game_Design/GAME_RULES.md) | 单局规则闭环 | CONFIRMED（V1 基础） |
@@ -103,7 +104,8 @@ warring-states-game/
 | --- | --- |
 | CONFIRMED | `CLAUDE.md`、`README.md`、`DIRECTORY_STRUCTURE.md`、`WORKFLOW.md`、`CHANGELOG.md`、`DECISIONS.md`、`PROJECT_OVERVIEW.md`、`ROADMAP.md`、`TASKS.md`、`VERSION.md`、`DESIGN_BASELINE_V1.md`、`GAME_DESIGN_PLAN.md`、`BATTLE_UI_REFERENCE_v01.md`（UI 参考）、`PROJECT_WORLD_AND_ART_BIBLE.md`（V1.0） |
 | CONFIRMED（V1 基础） | `01_Game_Design/` 全部设计文档与 `BALANCE/`、`02_World_And_Art/` 全部细分规范、`UI_GUIDELINES.md`、`LEVEL_GUIDELINES.md` |
-| PENDING / NOT_STARTED | 正式美术资源、UI 视觉稿、关卡布局、D7 技术方案、广告 SDK/合规与实施排期 |
+| CONFIRMED | `TECHNICAL_ARCHITECTURE.md`（D7 技术架构；实施未启动） |
+| PENDING / NOT_STARTED | 正式美术资源、UI 视觉稿、关卡布局、广告 SDK/合规、实施排期与 Cocos 工程 |
 
 ## 5. 目录管理规则（当前阶段）
 

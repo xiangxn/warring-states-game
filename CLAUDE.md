@@ -6,12 +6,13 @@
 > 最高设计基准：[PROJECT_WORLD_AND_ART_BIBLE.md](02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md)
 > 玩法定稿：[GAME_DESIGN_PLAN.md](01_Game_Design/GAME_DESIGN_PLAN.md)（D-020，2026-12-08）
 > V1 设计基线：[DESIGN_BASELINE_V1.md](00_Project_Management/DESIGN_BASELINE_V1.md)（D-027，2026-12-08）
+> D7 技术架构：[TECHNICAL_ARCHITECTURE.md](01_Game_Design/TECHNICAL_ARCHITECTURE.md)（D-031，2026-12-08）
 
 ## 1. 项目基本介绍
 
 `warring-states-game` 是一款以中国战国时期为故事背景的微信小游戏。项目采用真实战国历史国家作为世界观基础，玩家从中山国开始游戏，并逐步接触其他战国国家。历史元素是游戏背景与视觉灵感来源，但本项目不追求严肃的历史模拟。
 
-项目已按 D-024 重置为**纯设计阶段**：保留设计、管理与基准文档；Demo A、Blender 工具、测试报告、角色/场景资产与实施内容已移除，不保留归档。D1–D6 已按 D-027 定稿为 V1 设计基线，下一步为 D7 技术实施方案；D7 完成并获得用户明确授权前，不创建工程、不安装依赖、不制作资产、不进入实施。任何未在文档中明确标记为 `CONFIRMED` 的内容都不能被当作既定事实。
+项目已按 D-024 重置为**纯设计阶段**：保留设计、管理与基准文档；Demo A、Blender 工具、测试报告、角色/场景资产与实施内容已移除，不保留归档。D1–D6 已按 D-027 定稿为 V1 设计基线，D7 技术架构已按 D-031 定稿；但实施未启动，用户明确暂不创建 Cocos 工程。用户单独明确启动实施前，不创建工程、不安装依赖、不制作资产、不编写业务代码。任何未在文档中明确标记为 `CONFIRMED` 的内容都不能被当作既定事实。
 
 ## 2. 设计与美术的基准文档（最高优先级）
 
@@ -258,15 +259,16 @@
 - 已按用户指令移除旧角色资产、Demo A、Blender 工具、测试报告、角色/场景资产与实施内容（D-023/D-024），不保留归档。
 - 当前工作区只保留 `00_Project_Management/`、`01_Game_Design/`、`02_World_And_Art/`、`05_UI_UX/`、`08_Levels/` 与根文档。
 - **D1–D6 已定稿为 V1 设计基线**（D-027）：玩法规则、关卡与推图、兵种与守将、金币经济与 IAA、5 个核心界面、美术需求。
-- D7 技术实施方案与排期待后续讨论。
-- 设计定稿标准：D1–D6 已作为 V1 基础定稿；D7 完成并获得用户明确授权后才进入实施。
-- 实施阶段在 D7 前保持 `BLOCKED`，不启动。
+- **D7 技术架构已定稿**（D-031）：`01_Game_Design/TECHNICAL_ARCHITECTURE.md`，以 Cocos Creator 3.8 LTS + TypeScript 为基线；实施与排期未启动。
+- 用户明确暂不创建 Cocos 工程；创建工程、安装依赖、接入广告 SDK、制作资产、编写业务代码均需用户单独明确启动。
+- 实施阶段保持 `BLOCKED`，不启动。
 - 没有可运行工程、正式美术、经过可玩验证的数值、构建产物或测试报告。
 
 ## 13. 关联文档
 
 - [PROJECT_WORLD_AND_ART_BIBLE.md](02_World_And_Art/PROJECT_WORLD_AND_ART_BIBLE.md)
 - [GAME_DESIGN_PLAN.md](01_Game_Design/GAME_DESIGN_PLAN.md)
+- [TECHNICAL_ARCHITECTURE.md](01_Game_Design/TECHNICAL_ARCHITECTURE.md)
 - [BATTLE_UI_REFERENCE_v01.md](05_UI_UX/Battle_UI/BATTLE_UI_REFERENCE_v01.md)
 - [README.md](README.md)
 - [DIRECTORY_STRUCTURE.md](DIRECTORY_STRUCTURE.md)
